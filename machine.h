@@ -574,6 +574,7 @@ typedef long	off_t;
 # if	!defined (alpha) && !defined (__alpha) && !defined (__alpha__) \
 && !defined (ia64) && !defined (__ia64) && !defined (__ia64__) \
 && !defined (x86_64) && !defined (__x86_64) && !defined (__x86_64__) \
+&& !defined (aarch64) && !defined (__aarch64__) \
 && !defined (s390x) && !defined (__s390x) && !defined (__s390x__) \
 && !defined (CONFIG_ARCH_S390X) \
 && (!defined (PPC) || !defined (__GNUC__) || (__GNUC__) >= 3)	/* for bug */
