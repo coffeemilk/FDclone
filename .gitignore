@@ -1,0 +1,28 @@
+# Build outputs
+*.o
+*.obj
+*.exe
+fd
+fdsh
+fdbsh
+fdnsh
+kanjicnv
+mkcat
+mkdict
+mkfuncno
+mkkanji
+mkmfsed
+mkdir_p
+mktankan
+mkunitbl
+expfunc
+object.arg
+Makefile.tmp
+mkmf.sed
+hmachine.h
+hmachine.sed
+config.h
+
+# Editor and OS files
+.DS_Store
+core
