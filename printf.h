@@ -4,8 +4,8 @@
  *	definitions & function prototype declarations for "printf.c"
  */
 
-#ifndef	__PRINTF_H_
-#define	__PRINTF_H_
+#ifndef	FDCLONE_PRINTF_H
+#define	FDCLONE_PRINTF_H
 
 #include "stream.h"
 
@@ -66,4 +66,4 @@ extern int printf_urgent;
 extern int printf_defkanji;
 #endif
 
-#endif	/* !__PRINTF_H_ */
+#endif	/* !FDCLONE_PRINTF_H */
